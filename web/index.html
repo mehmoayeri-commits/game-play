@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Game Play (Web)</title>
+  <meta name="description" content="Game Play — demo multiplayer platform prototype. Login, signup, admin panel and simple game UI." />
+  <meta name="robots" content="index,follow" />
+  <meta property="og:title" content="Game Play" />
+  <meta property="og:description" content="Demo game platform: login, signup, admin tools, and simple game UI." />
+  <link rel="canonical" href="https://YOUR_USER.github.io/YOUR_REPO/" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="loading" class="screen">
+    <div class="game-name">game play</div>
+    <div class="progress">
+      <div id="bar" class="bar"></div>
+    </div>
+  </div>
+
+  <div id="auth" class="screen hidden">
+    <h2 id="auth-title">Login</h2>
+    <div class="form-row">
+      <label>Username</label>
+      <input id="username" />
+    </div>
+    <div class="form-row">
+      <label>Password</label>
+      <input id="password" type="password" />
+    </div>
+    <div id="signup-extra" class="hidden">
+      <div class="form-row">
+        <label>Confirm</label>
+        <input id="confirm" type="password" />
+      </div>
+      <div class="form-row horiz">
+        <label>Gender</label>
+        <label><input type="radio" name="gender" value="Boy" checked /> Boy</label>
+        <label><input type="radio" name="gender" value="Girl" /> Girl</label>
+      </div>
+    </div>
+    <div class="form-row">
+      <button id="submit">Login</button>
+      <button id="toggle">New user? Sign Up</button>
+    </div>
+    <div id="status" class="status"></div>
+  </div>
+
+  <div id="home" class="screen hidden white-bg">
+    <div class="top-left">
+      <canvas id="avatar" width="60" height="60"></canvas>
+      <div id="name" class="name"></div>
+      <canvas id="friendBadge" width="28" height="28" class="badge"></canvas>
+    </div>
+    <div class="top-right">GAMES</div>
+    <div class="center-area"></div>
+    <div class="bottom-right">
+      <button id="chat">Chat</button>
+      <button id="logout">Logout</button>
+    </div>
+  </div>
+
+  <div id="admin" class="screen hidden">
+    <h3>Admin Panel</h3>
+    <div>
+      <select id="players" size="8"></select>
+    </div>
+    <div class="form-row">
+      <label>Ban hours</label>
+      <input id="banhours" value="24" />
+      <button id="ban">Ban</button>
+      <button id="unban">Unban</button>
+    </div>
+    <div class="form-row">
+      <button id="admin-logout">Logout</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

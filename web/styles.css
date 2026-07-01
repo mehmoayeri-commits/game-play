@@ -1,0 +1,21 @@
+*{box-sizing:border-box;font-family:Segoe UI,Arial,sans-serif}
+body,html{height:100%;margin:0}
+.screen{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh}
+.hidden{display:none}
+.white-bg{background:#fff}
+.game-name{font-size:28px;margin-bottom:20px;text-transform:capitalize}
+.progress{width:320px;height:14px;border:1px solid #aaa;background:#eee;border-radius:8px;overflow:hidden}
+.bar{height:100%;width:0;background:#6495ED}
+.form-row{margin:8px}
+.form-row label{display:block;margin-bottom:4px}
+.form-row input{padding:6px;width:200px}
+.form-row.horiz{display:flex;gap:10px;align-items:center}
+.status{color:#333;margin-top:8px}
+.top-left{position:fixed;left:12px;top:8px;display:flex;flex-direction:column;align-items:center}
+.top-left .name{margin-top:6px}
+.top-right{position:fixed;right:16px;top:12px;font-weight:700}
+.bottom-right{position:fixed;right:16px;bottom:16px;display:flex;gap:8px}
+.center-area{flex:1}
+.badge{margin-top:6px}
+#players{width:320px}
+button{padding:6px 10px}

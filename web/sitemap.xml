@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Replace the <loc> URL with your published site URL -->
+  <url>
+	<loc>https://YOUR_USER.github.io/YOUR_REPO/</loc>
+	<changefreq>weekly</changefreq>
+	<priority>0.8</priority>
+  </url>
+</urlset>
